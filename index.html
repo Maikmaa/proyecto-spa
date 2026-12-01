@@ -4,63 +4,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Belmo Spa</title>
+    <meta name="description" content="Belmo Spa: un espacio para desconectarte, relajarte y cuidar de ti.">
+    <title>Belmo Spa | Bienestar y relajación</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
-    <header>
-        <a href="index.html">LOGO SPA</a>
+    <header class="encabezado">
+        <a class="logo" href="index.html">BELMO <span>SPA</span></a>
 
-        <nav aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
+        <nav class="navegacion" aria-label="Navegación principal">
+            <a href="index.html" aria-current="page">Inicio</a>
             <a href="#servicios">Servicios</a>
             <a href="#nosotros">Nosotros</a>
-            <a href="contacto.html">Contacto</a>
+            <a class="enlace-contacto" href="contacto.html">Contacto</a>
         </nav>
     </header>
 
-    <main>
-        <section aria-labelledby="titulo-principal">
-            <h1 id="titulo-principal">¡Ven a Belmo Spa, escápate, desconéctate y relájate!</h1>
-            <p>Deja que tu esencia se encuentre con tu calma.</p>
-            <a href="contacto.html">Reservar</a>
+    <main class="contenido-principal">
+
+        <section class="portada" aria-labelledby="titulo-principal">
+            <div class="portada-contenido">
+                <p class="etiqueta">TU MOMENTO DE BIENESTAR</p>
+
+                <h1 id="titulo-principal">
+                    ¡Ven a Belmo Spa, escápate, desconéctate y relájate!
+                </h1>
+
+                <p class="subtitulo">
+                    Deja que tu esencia se encuentre con tu calma.
+                </p>
+
+                <a class="boton" href="contacto.html">Reservar una cita</a>
+            </div>
+
+            <div class="portada-imagen">
+                <img src="img/spa.jpg"
+                     alt="Sala de spa con camillas de masaje y decoración relajante">
+            </div>
         </section>
 
-        <section id="servicios">
-            <h2>Nuestros servicios</h2>
+        <section class="servicios" id="servicios">
+            <div class="titulo-seccion">
+                <p class="etiqueta">CUIDADO Y BIENESTAR</p>
+                <h2>Nuestros servicios</h2>
+                <p>Un espacio pensado para dedicarte tiempo y cuidar de ti.</p>
+            </div>
 
-            <div>
-                <article>
+            <div class="lista-servicios">
+                <article class="tarjeta-servicio">
+                    <span class="numero-servicio">01</span>
                     <h3>Masajes Signature &amp; Wellness</h3>
+                    <span class="detalle-tarjeta">Descubre más</span>
                 </article>
 
-                <article>
+                <article class="tarjeta-servicio">
+                    <span class="numero-servicio">02</span>
                     <h3>Faciales Avanzados &amp; Skin Care</h3>
+                    <span class="detalle-tarjeta">Descubre más</span>
                 </article>
 
-                <article>
+                <article class="tarjeta-servicio">
+                    <span class="numero-servicio">03</span>
                     <h3>Body Sculpting &amp; Renovación Corporal</h3>
+                    <span class="detalle-tarjeta">Descubre más</span>
                 </article>
             </div>
         </section>
 
-        <section id="nosotros">
-            <img src="imagenes/spa.jpg"
-                 alt="Fotografía de una sala de spa con camillas de masaje y decoración relajante">
+        <section class="nosotros" id="nosotros">
+            <div class="nosotros-imagen">
+                <img src="img/spa.jpg"
+                     alt="Ambiente tranquilo y relajante de Belmo Spa">
+            </div>
 
-            <h2>Quiénes somos</h2>
-            <p>En Belmo Spa somos un espacio de relajacion donde podras conectarte contigo mismo, ven y compruebalo.</p>
+            <div class="nosotros-contenido">
+                <p class="etiqueta">CONÓCENOS</p>
+                <h2>Un espacio para reconectar contigo</h2>
+
+                <p>
+                    En Belmo Spa somos un espacio de relajación donde podrás
+                    conectarte contigo mismo. Ven y compruébalo.
+                </p>
+
+                <a class="boton boton-secundario" href="contacto.html">
+                    Contáctanos
+                </a>
+            </div>
         </section>
+
+        <section class="llamada-contacto">
+            <p class="etiqueta">TU BIENESTAR COMIENZA AQUÍ</p>
+            <h2>Regálate un momento para ti</h2>
+            <a class="boton" href="contacto.html">Solicitar información</a>
+        </section>
+
     </main>
 
-    <footer>
-        <p>
-            Belmo Spa · Av. Principal, Santo Domingo, República Dominicana ·
-            Teléfono 809-555-0142 ·
-            <a href="https://facebook.com/">Facebook</a> ·
-            <a href="https://instagram.com/">Instagram</a> ·
-            &copy; 2026 Belmo Spa
-        </p>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <a class="logo logo-pie" href="index.html">BELMO <span>SPA</span></a>
+
+            <p>
+                Av. Principal, Santo Domingo, República Dominicana
+            </p>
+
+            <p>Teléfono: 809-555-0142</p>
+
+            <div class="redes-sociales">
+                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 Belmo Spa. Todos los derechos reservados.</p>
     </footer>
 
 </body>

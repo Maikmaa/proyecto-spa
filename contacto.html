@@ -4,55 +4,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario de contacto - Belmo Spa</title>
+    <meta name="description" content="Comunícate con Belmo Spa para obtener información.">
+    <title>Contacto | Belmo Spa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-    <header>
-        <a href="index.html">LOGO SPA</a>
+    <header class="encabezado">
+        <a class="logo" href="index.html">BELMO <span>SPA</span></a>
 
-        <nav aria-label="Navegación principal">
+        <nav class="navegacion" aria-label="Navegación principal">
             <a href="index.html">Inicio</a>
             <a href="index.html#servicios">Servicios</a>
             <a href="index.html#nosotros">Nosotros</a>
-            <a href="contacto.html">Contacto</a>
+            <a class="enlace-contacto" href="contacto.html" aria-current="page">Contacto</a>
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h1>Formulario de contacto</h1>
+    <main class="pagina-contacto">
 
-            <form action="#" method="post">
+        <section class="contacto-introduccion">
+            <p class="etiqueta">ESTAMOS PARA AYUDARTE</p>
+            <h1>Hablemos de tu bienestar</h1>
+            <p>
+                Comunícate con nosotros para obtener información sobre Belmo Spa.
+            </p>
+        </section>
 
-                <div>
-                    <label for="nombre">Nombre:</label>
-                    <input type="text" id="nombre" name="nombre" required>
+        <section class="contacto-contenido">
+
+            <div class="informacion-contacto">
+                <h2>Información de contacto</h2>
+
+                <div class="dato-contacto">
+                    <h3>Dirección</h3>
+                    <p>Av. Principal, Santo Domingo, República Dominicana</p>
                 </div>
 
-                <div>
-                    <label for="correo">Correo electrónico:</label>
-                    <input type="email" id="correo" name="correo" required>
+                <div class="dato-contacto">
+                    <h3>Teléfono</h3>
+                    <p>809-555-0142</p>
                 </div>
 
-                <div>
-                    <label for="mensaje">Mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                <div class="dato-contacto">
+                    <h3>Redes sociales</h3>
+                    <p>
+                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        ·
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </p>
+                </div>
+            </div>
+
+            <form class="formulario-contacto" action="#" method="post">
+                <h2>Envíanos un mensaje</h2>
+
+                <div class="grupo-campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Escribe tu nombre"
+                        required
+                    >
                 </div>
 
-                <button type="submit">Enviar</button>
+                <div class="grupo-campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        required
+                    >
+                </div>
 
+                <div class="grupo-campo">
+                    <label for="telefono">Teléfono</label>
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="Tu número de teléfono"
+                    >
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="5"
+                        placeholder="¿En qué podemos ayudarte?"
+                        required
+                    ></textarea>
+                </div>
+
+                <button class="boton boton-enviar" type="submit">
+                    Enviar mensaje
+                </button>
             </form>
+
         </section>
     </main>
 
-    <footer>
-        <p>
-            Belmo Spa · Av. Principal, Santo Domingo, República Dominicana ·
-            Teléfono 809-555-0142 ·
-            <a href="https://facebook.com/">Facebook</a> ·
-            <a href="https://instagram.com/">Instagram</a> ·
-            &copy; 2026 Belmo Spa
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <a class="logo logo-pie" href="index.html">BELMO <span>SPA</span></a>
+
+            <p>Av. Principal, Santo Domingo, República Dominicana</p>
+            <p>Teléfono: 809-555-0142</p>
+
+            <div class="redes-sociales">
+                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Belmo Spa. Todos los derechos reservados.
         </p>
     </footer>
 
